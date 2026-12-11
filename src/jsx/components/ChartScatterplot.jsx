@@ -113,7 +113,7 @@ function ScatterplotChart({
             symbolFill: '#000'
           }
         },
-        enabled: true,
+        enabled: false,
         filename: '2023-unctad'
       },
       legend: {
